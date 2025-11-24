@@ -1,0 +1,43 @@
+body {
+    /* Initial style */
+    transition: background-color 0.5s ease; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4; 
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.color-button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    transition: opacity 0.3s;
+}
+
+.color-button:hover {
+    opacity: 0.8;
+}
+
+#red-btn {
+    background-color: red;
+}
+
+#green-btn {
+    background-color: green;
+}
+
+#blue-btn {
+    background-color: blue;
+}
